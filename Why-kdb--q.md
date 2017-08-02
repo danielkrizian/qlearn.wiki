@@ -18,6 +18,9 @@ In addition, modern CPUs provide custom interfaces to accelerate **vector proces
 
 Derivatives pricing library doing powerful stuff in just one page of source code. _To be included._
 
+## kdb+/q developers attract premium salaries
+_Data to be included._
+
 ## Philosophy
 - array (or vector) oriented
 - functional
